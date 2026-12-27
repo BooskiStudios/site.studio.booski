@@ -523,6 +523,9 @@ footer{background:var(--charcoal);color:rgba(244,240,230,.75);padding:clamp(2.4r
 
 @media (prefers-reduced-motion:reduce){.bob-ember{animation:none;display:none}.bob-dealer img,.bob-relic{transition:none}}
 
+.foot-grid{grid-template-columns:1.1fr 1fr}
+.hire-grid .quote p{font:400 1rem/1.55 var(--body);color:var(--ink-soft)}
+@media (min-width:900px){.hire-grid{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
@@ -536,6 +539,7 @@ footer{background:var(--charcoal);color:rgba(244,240,230,.75);padding:clamp(2.4r
       <li><a href="#about">About</a></li>
       <li><a href="#devlog">Journal</a></li>
       <li><a href="#tools">Tools</a></li>
+      <li><a href="#hire">Hire us</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <a class="btn btn-lime btn-sm nav-cta" href="#games">Play a Brighter Tomorrow →</a>
@@ -665,7 +669,7 @@ footer{background:var(--charcoal);color:rgba(244,240,230,.75);padding:clamp(2.4r
             <p>Win and your hand total is the damage you deal. Lose or bust and the dealer&rsquo;s total is what you take. Double down and it doubles, both ways.</p>
             <div class="bob-step-art"><img src="assets/bust-or-bleed/bosses/house.webp" alt="" loading="lazy"></div></li>
           <li class="bob-step"><span class="bob-step-num" aria-hidden="true">3</span><h4>Bend the rules</h4>
-            <p>Relics change how hands score: sharpen your hits, soften theirs, turn a tie into a win, triple a double down.</p>
+            <p>Collect relics that change how hands play out, and build a run around them.</p>
             <div class="bob-step-art relic"><img src="assets/bust-or-bleed/relics/relic_gloves.webp" alt="" loading="lazy"></div></li>
         </ol>
       </div>
@@ -679,15 +683,15 @@ footer{background:var(--charcoal);color:rgba(244,240,230,.75);padding:clamp(2.4r
           </article>
           <article class="bob-tile">
             <div class="bob-tile-art relics"><img src="assets/bust-or-bleed/relics/relic_seven.webp" alt="" loading="lazy"><img src="assets/bust-or-bleed/relics/relic_gauntlet.webp" alt="" loading="lazy"><img src="assets/bust-or-bleed/relics/relic_vampirism.webp" alt="" loading="lazy"><img src="assets/bust-or-bleed/relics/relic_spring.webp" alt="" loading="lazy"></div>
-            <div class="bob-tile-body"><h4>Relics that break the rules</h4><p>44 relics, five of them rare boss relics, that change how hands score. A 22 counts as 21. A tie becomes a win. A double down hits triple.</p></div>
+            <div class="bob-tile-body"><h4>Relics that break the rules</h4><p>44 relics to discover, including rare boss relics. Some bend the rules further than others.</p></div>
           </article>
           <article class="bob-tile">
             <div class="bob-tile-art trio"><img src="assets/bust-or-bleed/monsters/rat.webp" alt="" loading="lazy"><img src="assets/bust-or-bleed/monsters/gob.webp" alt="" loading="lazy"><img src="assets/bust-or-bleed/monsters/knight.webp" alt="" loading="lazy"></div>
-            <div class="bob-tile-body"><h4>Know your dealer</h4><p>Every monster plays by its own rules: some are timid, some reckless, some heal when they win, some armour up, some bury your first card.</p></div>
+            <div class="bob-tile-body"><h4>Know your dealer</h4><p>Every monster plays its own way. Learn their habits before they learn yours.</p></div>
           </article>
           <article class="bob-tile">
             <div class="bob-tile-art path" style="--felt:url(assets/bust-or-bleed/felts/felt-depth-2.jpg)"><img src="assets/bust-or-bleed/cards/cardback-crimson.webp" alt="" loading="lazy"><img src="assets/bust-or-bleed/cards/cardback-default.webp" alt="" loading="lazy"><img src="assets/bust-or-bleed/cards/cardback-midnight.webp" alt="" loading="lazy"></div>
-            <div class="bob-tile-body"><h4>Pick your path</h4><p>Each depth is dealt as face-down cards. Choose fights, elites, cursed tables, shops, campfires, treasure and mystery rooms. High-stakes cards are tougher but pay double.</p></div>
+            <div class="bob-tile-body"><h4>Pick your path</h4><p>Each depth is dealt as face-down cards. Choose your route and decide how much to risk.</p></div>
           </article>
           <article class="bob-tile">
             <div class="bob-tile-art depths" role="img" aria-label="The four depths: Cellars, Catacombs, Vaults and Abyss">
@@ -708,40 +712,14 @@ footer{background:var(--charcoal);color:rgba(244,240,230,.75);padding:clamp(2.4r
       <div class="bob-block" data-reveal>
         <h3 class="bob-block-title">Meet the dealers</h3>
         <div class="bob-dealers">
-          <figure class="bob-dealer house" tabindex="0"><img src="assets/bust-or-bleed/bosses/house.webp" alt="The House, a red-skinned dealer in a top hat holding four aces." width="834" height="1280" loading="lazy"><figcaption><strong>The House</strong><span>The final boss. Plays two hands and wins every tie.</span></figcaption></figure>
-          <figure class="bob-dealer" tabindex="0"><img src="assets/bust-or-bleed/monsters/rat.webp" alt="" loading="lazy"><figcaption><strong>Cellar Rat</strong><span>Timid: stands early.</span></figcaption></figure>
-          <figure class="bob-dealer" tabindex="0"><img src="assets/bust-or-bleed/monsters/skel.webp" alt="" loading="lazy"><figcaption><strong>Skeleton</strong><span>By the book: stands on 17.</span></figcaption></figure>
-          <figure class="bob-dealer" tabindex="0"><img src="assets/bust-or-bleed/monsters/gob.webp" alt="" loading="lazy"><figcaption><strong>Goblin Cardsharp</strong><span>Reckless: hits until 18.</span></figcaption></figure>
-          <figure class="bob-dealer" tabindex="0"><img src="assets/bust-or-bleed/monsters/slime.webp" alt="" loading="lazy"><figcaption><strong>Bog Slime</strong><span>Vampiric: heals when it wins.</span></figcaption></figure>
-          <figure class="bob-dealer" tabindex="0"><img src="assets/bust-or-bleed/monsters/knight.webp" alt="" loading="lazy"><figcaption><strong>Rusted Knight</strong><span>Armoured: your hits deal less.</span></figcaption></figure>
-          <figure class="bob-dealer" tabindex="0"><img src="assets/bust-or-bleed/monsters/ogre.webp" alt="" loading="lazy"><figcaption><strong>Ogre Bouncer</strong><span>Elite. Hits hard and wears armour.</span></figcaption></figure>
-          <figure class="bob-dealer" tabindex="0"><img src="assets/bust-or-bleed/monsters/wraith.webp" alt="" loading="lazy"><figcaption><strong>Card Wraith</strong><span>Elite. Heals when it wins.</span></figcaption></figure>
+          <figure class="bob-dealer house" tabindex="0"><img src="assets/bust-or-bleed/bosses/house.webp" alt="The House, a red-skinned dealer in a top hat holding four aces." width="834" height="1280" loading="lazy"><figcaption><strong>The House</strong><span>The final dealer. Don&rsquo;t expect a fair game.</span></figcaption></figure>
+          <figure class="bob-dealer" tabindex="0"><img src="assets/bust-or-bleed/monsters/rat.webp" alt="" loading="lazy"><figcaption><strong>Cellar Rat</strong><span>Nervous company.</span></figcaption></figure>
+          <figure class="bob-dealer" tabindex="0"><img src="assets/bust-or-bleed/monsters/skel.webp" alt="" loading="lazy"><figcaption><strong>Skeleton</strong><span>Plays it by the book.</span></figcaption></figure>
+          <figure class="bob-dealer" tabindex="0"><img src="assets/bust-or-bleed/monsters/gob.webp" alt="" loading="lazy"><figcaption><strong>Goblin Cardsharp</strong><span>Never knows when to stop.</span></figcaption></figure>
+          <figure class="bob-dealer" tabindex="0"><img src="assets/bust-or-bleed/monsters/slime.webp" alt="" loading="lazy"><figcaption><strong>Bog Slime</strong><span>Harder to shake than it looks.</span></figcaption></figure>
+          <figure class="bob-dealer" tabindex="0"><img src="assets/bust-or-bleed/monsters/knight.webp" alt="" loading="lazy"><figcaption><strong>Rusted Knight</strong><span>Has seen better days.</span></figcaption></figure>
           <figure class="bob-dealer" tabindex="0"><img src="assets/bust-or-bleed/monsters/mimic.webp" alt="" loading="lazy"><figcaption><strong>The Mimic</strong><span>It was never a chest.</span></figcaption></figure>
-          <figure class="bob-dealer boss" tabindex="0"><img src="assets/bust-or-bleed/bosses/pitboss.webp" alt="" loading="lazy"><figcaption><strong>The Pit Boss</strong><span>Every third hand counts double, both ways.</span></figcaption></figure>
-          <figure class="bob-dealer boss" tabindex="0"><img src="assets/bust-or-bleed/bosses/undertaker.webp" alt="" loading="lazy"><figcaption><strong>The Undertaker</strong><span>Buries your first card, and heals when you bust.</span></figcaption></figure>
-          <figure class="bob-dealer boss" tabindex="0"><img src="assets/bust-or-bleed/bosses/auditor.webp" alt="" loading="lazy"><figcaption><strong>The Auditor</strong><span>One of your relics stops working every hand.</span></figcaption></figure>
         </div>
-      </div>
-
-      <div class="bob-block" data-reveal>
-        <h3 class="bob-block-title">Relics that bend the rules</h3>
-        <div class="bob-relics" id="bob-relics">
-          <button class="bob-relic" type="button" data-name="Whetstone" data-effect="+3 damage on every winning hand" aria-pressed="true" aria-label="Whetstone: +3 damage on every winning hand"><img src="assets/bust-or-bleed/relics/relic_sharpeningstone.webp" alt="" width="128" height="128" loading="lazy"></button>
-          <button class="bob-relic" type="button" data-name="Lucky Seven" data-effect="Winning hands holding a 7 deal +6 damage" aria-pressed="false" aria-label="Lucky Seven: Winning hands holding a 7 deal +6 damage"><img src="assets/bust-or-bleed/relics/relic_seven.webp" alt="" width="128" height="128" loading="lazy"></button>
-          <button class="bob-relic" type="button" data-name="Gambler&rsquo;s Gloves" data-effect="A winning double down deals &times;3 instead of &times;2" aria-pressed="false" aria-label="Gambler&rsquo;s Gloves: A winning double down deals &times;3 instead of &times;2"><img src="assets/bust-or-bleed/relics/relic_gloves.webp" alt="" width="128" height="128" loading="lazy"></button>
-          <button class="bob-relic" type="button" data-name="Iron Gauntlet" data-effect="Take 4 less damage from every hit" aria-pressed="false" aria-label="Iron Gauntlet: Take 4 less damage from every hit"><img src="assets/bust-or-bleed/relics/relic_gauntlet.webp" alt="" width="128" height="128" loading="lazy"></button>
-          <button class="bob-relic" type="button" data-name="Vampire Fang" data-effect="Heal 5 HP whenever you win a hand" aria-pressed="false" aria-label="Vampire Fang: Heal 5 HP whenever you win a hand"><img src="assets/bust-or-bleed/relics/relic_vampirism.webp" alt="" width="128" height="128" loading="lazy"></button>
-          <button class="bob-relic" type="button" data-name="Elastic Rule" data-effect="A total of 22 counts as 21 (and still hits for 22)" aria-pressed="false" aria-label="Elastic Rule: A total of 22 counts as 21 (and still hits for 22)"><img src="assets/bust-or-bleed/relics/relic_spring.webp" alt="" width="128" height="128" loading="lazy"></button>
-          <button class="bob-relic" type="button" data-name="Deep Pockets" data-effect="Pushes add 50% more to the clash bonus" aria-pressed="false" aria-label="Deep Pockets: Pushes add 50% more to the clash bonus"><img src="assets/bust-or-bleed/relics/relic_coinbag.webp" alt="" width="128" height="128" loading="lazy"></button>
-          <button class="bob-relic" type="button" data-name="Lucky Coin" data-effect="+3 gold for every hand you win" aria-pressed="false" aria-label="Lucky Coin: +3 gold for every hand you win"><img src="assets/bust-or-bleed/relics/relic_starcoin.webp" alt="" width="128" height="128" loading="lazy"></button>
-          <button class="bob-relic" type="button" data-name="Stalemate Coin" data-effect="+5 gold every time a hand is pushed" aria-pressed="false" aria-label="Stalemate Coin: +5 gold every time a hand is pushed"><img src="assets/bust-or-bleed/relics/relic_rustycoin.webp" alt="" width="128" height="128" loading="lazy"></button>
-          <button class="bob-relic" type="button" data-name="Spyglass" data-effect="On the map, reveals one extra column ahead" aria-pressed="false" aria-label="Spyglass: On the map, reveals one extra column ahead"><img src="assets/bust-or-bleed/relics/relic_scope.webp" alt="" width="128" height="128" loading="lazy"></button>
-          <button class="bob-relic" type="button" data-name="Marked Deck" data-effect="Rare. Reveals the whole map of the depth you are in" aria-pressed="false" aria-label="Marked Deck: Rare. Reveals the whole map of the depth you are in"><img src="assets/bust-or-bleed/relics/relic_deck.webp" alt="" width="128" height="128" loading="lazy"></button>
-          <button class="bob-relic" type="button" data-name="Hooded Lantern" data-effect="On the map, the card you select also lights up the card directly to its right" aria-pressed="false" aria-label="Hooded Lantern: On the map, the card you select also lights up the card directly to its right"><img src="assets/bust-or-bleed/relics/relic_lantern.webp" alt="" width="128" height="128" loading="lazy"></button>
-          <button class="bob-relic" type="button" data-name="Gambler&rsquo;s Luck" data-effect="Pushes count as wins for you, even against the House" aria-pressed="false" aria-label="Gambler&rsquo;s Luck: Pushes count as wins for you, even against the House"><img src="assets/bust-or-bleed/relics/relic_lucky.webp" alt="" width="128" height="128" loading="lazy"></button>
-          <button class="bob-relic" type="button" data-name="Counter&rsquo;s Notes" data-effect="Shows whether the next card is high (10 to A) or low" aria-pressed="false" aria-label="Counter&rsquo;s Notes: Shows whether the next card is high (10 to A) or low"><img src="assets/bust-or-bleed/relics/relic_tallybook.webp" alt="" width="128" height="128" loading="lazy"></button>
-        </div>
-        <p class="bob-relic-detail" id="bob-relic-detail" aria-live="polite"><strong>Whetstone</strong>+3 damage on every winning hand</p>
       </div>
 
       <div class="bob-block" data-reveal>
@@ -785,7 +763,7 @@ footer{background:var(--charcoal);color:rgba(244,240,230,.75);padding:clamp(2.4r
         <span class="eyebrow">About Booski</span>
         <h2>Worlds Worth<span class="dot"></span> Wandering Into.<span class="dot"></span></h2>
         <p class="lede">Booski Studios core focus lies in community input and making sure every game gets our full attention, and every idea gets a real chance.</p>
-        <a class="btn btn-outline" href="#games">Our story →</a>
+        <a class="btn btn-outline" href="#games">See our games →</a>
         <p class="note"><svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="#F06BAA" stroke-width="3"/><circle cx="13.5" cy="17" r="2.4" fill="#F06BAA"/><circle cx="26.5" cy="17" r="2.4" fill="#F06BAA"/><path d="M11 24c3 5 15 5 18 0" stroke="#F06BAA" stroke-width="3" stroke-linecap="round" fill="none"/></svg> Better games, brighter tomorrows.</p>
       </div>
     </div>
@@ -799,18 +777,6 @@ footer{background:var(--charcoal);color:rgba(244,240,230,.75);padding:clamp(2.4r
       <div class="stat"><div class="stat-icon" style="background:var(--yellow)"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l5.5 12.5L42 20l-9.5 9L35 42 24 35 13 42l2.5-13L6 20l12.5-1.5z" fill="#171717"/></svg></div><div><b>100%</b><span>Indie &amp; independent</span></div></div>
       <div class="stat"><div class="stat-icon" style="background:var(--lime)"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="none" stroke="#171717" stroke-width="3"/><ellipse cx="24" cy="24" rx="7" ry="18" fill="none" stroke="#171717" stroke-width="2.4"/><path d="M6 24h36M8 15h32M8 33h32" stroke="#171717" stroke-width="2.2"/></svg></div><div><b>A brighter</b><span>Tomorrow</span></div></div>
       <p class="stats-note"><svg viewBox="0 0 40 40" width="24" height="24" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="#171717" stroke-width="3"/><circle cx="13.5" cy="17" r="2.4" fill="#171717"/><circle cx="26.5" cy="17" r="2.4" fill="#171717"/><path d="M11 24c3 5 15 5 18 0" stroke="#171717" stroke-width="3" stroke-linecap="round" fill="none"/></svg> We see you. Thank you.</p>
-    </div>
-  </section>
-
-  <!-- ===== PRAISE ===== -->
-  <section class="section on-paper">
-    <div class="wrap">
-      <div class="section-head" data-reveal><div><span class="eyebrow">What people said</span><h2>Praise for our work</h2></div></div>
-      <div class="quotes" data-reveal>
-        <blockquote class="quote"><p>"Quietly one of the most charming things on Steam this year."</p><cite>— Outlet name</cite></blockquote>
-        <blockquote class="quote"><p>"Gentle, strange, and completely sure of itself."</p><cite>— Outlet name</cite></blockquote>
-        <blockquote class="quote"><p>"Proof a small team with a clear idea beats a big budget."</p><cite>— Outlet name</cite></blockquote>
-      </div>
     </div>
   </section>
 
@@ -869,6 +835,22 @@ footer{background:var(--charcoal);color:rgba(244,240,230,.75);padding:clamp(2.4r
     </div>
   </section>
 
+  <!-- ===== HIRE US ===== -->
+  <section class="section on-paper" id="hire">
+    <div class="wrap">
+      <div class="section-head" data-reveal><div><span class="eyebrow">Work with us</span><h2>Hire us</h2><p class="lede" style="margin-top:.6rem">Got a game idea? We can turn it into something you can play. We offer game development services in Unity and Unreal Engine, from first prototype to final fixes.</p></div></div>
+      <div class="quotes hire-grid" data-reveal>
+        <div class="quote"><h3>Playable prototypes</h3><p class="lede" style="margin:.6rem 0 0">A small, focused build to test your core idea.</p></div>
+        <div class="quote"><h3>Gameplay programming</h3><p class="lede" style="margin:.6rem 0 0">Movement, combat, inventories and other game systems.</p></div>
+        <div class="quote"><h3>Game design</h3><p class="lede" style="margin:.6rem 0 0">Core loops, mechanics, balancing and design documents.</p></div>
+        <div class="quote"><h3>Porting</h3><p class="lede" style="margin:.6rem 0 0">Bringing your Unity or Unreal game to mobile or another PC platform.</p></div>
+        <div class="quote"><h3>Bug fixing &amp; optimisation</h3><p class="lede" style="margin:.6rem 0 0">Tracking down crashes, glitches and performance problems.</p></div>
+        <div class="quote"><h3>QA testing</h3><p class="lede" style="margin:.6rem 0 0">Playtesting your build, with clear, repeatable bug reports.</p></div>
+      </div>
+      <p style="margin:1.6rem 0 0" data-reveal><a class="btn btn-lime" href="#contact">Tell us your idea →</a></p>
+    </div>
+  </section>
+
   <!-- ===== CONTACT ===== -->
   <section class="section" id="contact">
     <div class="wrap">
@@ -904,29 +886,15 @@ footer{background:var(--charcoal);color:rgba(244,240,230,.75);padding:clamp(2.4r
           <li><a href="#games">Games</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#devlog">Journal</a></li>
+          <li><a href="#hire">Hire us</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-      </div>
-      <div>
-        <h4 style="font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(244,240,230,.5);margin:0 0 .6rem">Stay in the loop</h4>
-        <p style="font-size:.86rem;color:rgba(244,240,230,.6);margin:0">Get studio updates, new game reveals and a peek behind the scenes.</p>
-        <div class="foot-form">
-          <input type="email" placeholder="Your email address">
-          <button class="btn btn-lime btn-sm" type="button">Subscribe →</button>
-        </div>
-        <div class="foot-socials">
-          <a href="#" aria-label="Discord"><svg viewBox="0 0 24 24" fill="none" stroke="#F4F0E6" stroke-width="1.6" aria-hidden="true"><path d="M8 12c1.5 1 2.5 1.3 4 1.3s2.5-.3 4-1.3M7 8.5C9 7.5 10.5 7 12 7s3 .5 5 1.5c1.3 2 2 4.5 2 8-1.5 1-3 1.5-3 1.5l-.8-1.3M7 8.5C5.7 10.5 5 13 5 16.5c0 0 1.5.5 3 1.5l.8-1.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="12" r="1" fill="#F4F0E6"/><circle cx="15" cy="12" r="1" fill="#F4F0E6"/></svg></a>
-          <a href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="#F4F0E6" aria-hidden="true"><path d="M4 4l7 8.5L4.4 20H6l5.8-6.4L16 20h4l-7.3-8.8L19.4 4H18l-5.4 6-4-6z"/></svg></a>
-          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="#F4F0E6" stroke-width="1.6" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.3"/><circle cx="16.2" cy="7.8" r="1"/></svg></a>
-          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="4" fill="none" stroke="#F4F0E6" stroke-width="1.6"/><path d="M10.5 9.5l5 2.5-5 2.5z" fill="#F4F0E6"/></svg></a>
-          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="#F4F0E6" aria-hidden="true"><path d="M14 3c.4 2 1.8 3.4 4 3.6v2.7c-1.5 0-2.9-.4-4-1.2v6.2A5.3 5.3 0 1 1 9.4 9.1v2.8a2.6 2.6 0 1 0 2 2.5V3z"/></svg></a>
-        </div>
       </div>
     </div>
     <div class="foot-bottom">
       <span>© 2026 Booski Studios. All rights reserved.</span>
       <span style="font-weight:700;color:var(--lime)">GAMES WORTH GETTING LOST IN.</span>
-      <ul class="foot-links"><li><a href="#">Privacy</a></li><li><a href="#">Terms</a></li><li><a href="#">Cookies</a></li></ul>
+      <ul class="foot-links"><li><a href="privacy.html">Privacy</a></li></ul>
     </div>
   </div>
 </footer>
@@ -957,13 +925,13 @@ const POSTS = [
     body: `<p class="post-lede">Every room is a hand of blackjack. Every monster is the dealer.</p>
 <p>Today we&rsquo;re introducing our first game: <strong>Bust or Bleed</strong>, a blackjack roguelike card battler. It is coming soon to Steam for Windows PC, and we plan to launch in Early Access.</p>
 <h4>So, what is it?</h4>
-<p>You are a card-slinger descending through a dungeon that turned out to be a casino. Every room is a hand of blackjack and every monster is the dealer. Beat its hand and your total is the damage you deal; lose, or bust, and you take its total instead. Collect relics that bend the rules, read each monster&rsquo;s habits, decide when to double down, and pick your path through a map that is dealt face-down, card by card. At the bottom of the dungeon waits the House, and the House never loses a tie.</p>
+<p>You are a card-slinger descending through a dungeon that turned out to be a casino. Every room is a hand of blackjack and every monster is the dealer. Beat its hand and your total is the damage you deal; lose, or bust, and you take its total instead. Collect relics that bend the rules, learn each monster&rsquo;s habits, decide when to double down, and pick your path through a map that is dealt face-down, card by card. At the bottom of the dungeon waits the House.</p>
 <blockquote class="post-quote">Win the hand, swing the sword. Lose it, and you bleed.</blockquote>
 <h4>What you&rsquo;ll be getting up to</h4>
 <ul class="post-list">
 <li><strong>Play the hand.</strong> Hit, stand or double down against a monster dealer. Get closer to 21 than it does without busting.</li>
-<li><strong>Know your dealer.</strong> 18 monsters, each with its own rules: some are timid, some reckless, some heal when they win, some bury your first card.</li>
-<li><strong>Bend the rules.</strong> 44 relics change how hands score. A 22 counts as 21. A tie becomes a win. A double down hits triple.</li>
+<li><strong>Know your dealer.</strong> 18 monsters, each with its own way of playing.</li>
+<li><strong>Bend the rules.</strong> 44 relics change how hands play out.</li>
 <li><strong>Pick your path.</strong> Four depths, each dealt as face-down cards, each ending in its own boss.</li>
 <li><strong>Make it yours.</strong> Three heroes, nine stakes, a daily run, a weekly challenge with a twist and seeded runs to share.</li>
 </ul>
@@ -1501,7 +1469,7 @@ renderTools();
   var BOB_STEAM_URL = "#"; // Set this once the Steam page exists
   document.querySelectorAll("[data-bob-steam]").forEach(function(a){
     a.setAttribute("href", BOB_STEAM_URL);
-    if (BOB_STEAM_URL === "#") a.addEventListener("click", function(e){ e.preventDefault(); });
+    if (BOB_STEAM_URL === "#") a.style.display = "none";
     else { a.target = "_blank"; a.rel = "noopener noreferrer"; }
   });
   var relicBtns = document.querySelectorAll(".bob-relic");
